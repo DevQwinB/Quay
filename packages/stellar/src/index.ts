@@ -1,4 +1,5 @@
 export * from "./asset";
+export * from "./contract-amount";
 export * from "./normalize";
 export * from "./refund-destination";
 export * from "./horizon-client";
