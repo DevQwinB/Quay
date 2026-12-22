@@ -106,6 +106,9 @@ importers:
       '@checkout/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@checkout/stellar':
+        specifier: workspace:*
+        version: link:../../packages/stellar
       '@checkout/widget':
         specifier: workspace:*
         version: link:../../packages/widget
